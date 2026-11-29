@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.jeanprp.postocheck",
+      "sha256_cert_fingerprints": [
+        "12:96:33:48:70:17:07:B8:AF:F5:E7:86:8A:61:E9:A9:46:FA:5C:7F:D3:0A:FB:5B:D6:27:29:40:1B:57:82:91"
+      ]
+    }
+  }
+]
